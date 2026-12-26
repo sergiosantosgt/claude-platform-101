@@ -1,0 +1,27 @@
+{
+  "name": "claude-platform-101",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "lesson-02": "tsx --env-file=.env.local lesson-02-first-call.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sergiosantosgt/claude-platform-101.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/sergiosantosgt/claude-platform-101/issues"
+  },
+  "homepage": "https://github.com/sergiosantosgt/claude-platform-101#readme",
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.25.0"
+  },
+  "devDependencies": {
+    "tsx": "^4.23.16"
+  }
+}
